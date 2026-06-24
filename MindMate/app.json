@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "MindMate",
+    "slug": "mindmate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#DCFCE7"
+    },
+    "android": {
+      "package": "com.fredericklim.mindmate",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#DCFCE7"
+      }
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d3bd4cb7-0aba-4ccd-bbbe-af0d3a37ec6d"
+      }
+    }
+  }
+}

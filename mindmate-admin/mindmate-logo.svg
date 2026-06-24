@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="MindMate">
+  <defs>
+    <linearGradient id="brainFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="#fff"/>
+  <path fill="url(#brainFill)" stroke="#fff" stroke-width="8" stroke-linejoin="round" d="M100 24c-28 0-48 18-52 42-6 32 8 58 28 72-8 10-12 24-10 38 2 18 16 32 34 32s32-14 34-32c2-14-2-28-10-38 20-14 34-40 28-72-4-24-24-42-52-42z"/>
+  <path fill="#22c55e" d="M100 78c-14 0-26 11-26 26 0 8 4 15 10 20l16 14 16-14c6-5 10-12 10-20 0-15-12-26-26-26z"/>
+  <path fill="#15803d" d="M118 118l28 22-10 12-28-22z"/>
+  <path fill="#15803d" d="M126 126l18 30-14 8-18-30z"/>
+</svg>

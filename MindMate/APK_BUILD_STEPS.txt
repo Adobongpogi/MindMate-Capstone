@@ -1,0 +1,49 @@
+MindMate APK build steps
+========================
+
+Project folder:
+C:\Users\villarjohn\OneDrive\Documents\MINDMATE PROJECT\MindMate\MindMate
+
+Option 1: EAS cloud APK build
+-----------------------------
+Best option if internet works.
+
+1. Open Cursor terminal.
+2. Run:
+   cd "C:\Users\villarjohn\OneDrive\Documents\MINDMATE PROJECT\MindMate\MindMate"
+3. Install EAS CLI once:
+   npm install -g eas-cli
+4. Login:
+   eas login
+5. Build APK:
+   npm run build:apk
+
+The APK will be available from the download link printed by EAS.
+
+Option 2: Local APK build
+-------------------------
+Use this if EAS cloud/network keeps timing out.
+
+Requirements:
+- Android Studio installed
+- Java/JDK installed
+- Android SDK configured
+
+Then run:
+cd "C:\Users\villarjohn\OneDrive\Documents\MINDMATE PROJECT\MindMate\MindMate"
+npm run prebuild:android
+npm run build:apk:local
+
+APK output:
+android\app\build\outputs\apk\debug\app-debug.apk
+
+Shortcut batch files
+--------------------
+You can double-click these files from the app folder:
+- build-apk-eas.bat
+- build-apk-local.bat
+
+Important
+---------
+expo start only opens the app in Expo Go. It does not create an APK.
+For an installable APK, use EAS build or the local Gradle build.

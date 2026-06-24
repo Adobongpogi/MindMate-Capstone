@@ -1,0 +1,33 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    function isAdmin() {
+      return request.auth != null; // Simple admin check based on auth for this context
+    }
+
+    match /users/{userId}/{allPaths=**} {
+      allow read: if request.auth != null;
+      allow write: if isAdmin() || request.auth.uid == userId;
+    }
+
+    match /counselors/{counselorId}/{allPaths=**} {
+      allow read: if request.auth != null;
+      allow write: if isAdmin() || request.auth.uid == counselorId;
+    }
+
+    match /admin-avatars/{uid}/{fileName} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    match /videos/{videoId}/{allPaths=**} {
+      allow read: if request.auth != null;
+      allow write: if isAdmin();
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
